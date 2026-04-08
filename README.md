@@ -1,0 +1,1 @@
+Place the folder inside Bepinex/plugins
